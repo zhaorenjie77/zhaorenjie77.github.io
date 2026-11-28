@@ -1,41 +1,38 @@
-:root {color-scheme:light;--paper:#fafaf7;--ink:#172b25;--text:#34403a;--accent:#23634c;--line:#ccd2ca;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:"Helvetica Neue",Arial,sans-serif}
+:root{--ink:#202a38;--blue:#195b91;--muted:#525e6c;--line:#dfe5eb;color-scheme:light}
 *{box-sizing:border-box}
-html{border-top:4px solid var(--ink);scroll-padding-top:1.5rem}
-body{margin:0;background:var(--paper);color:var(--text);font:1.03rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-.wrap{width:min(1080px,calc(100% - 6rem));margin-inline:auto}
-a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
-a:hover{text-decoration:underline;color:#113c2a}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.skip{position:absolute;top:-7rem;background:white;padding:.5rem}.skip:focus{top:.5rem}
-header,footer,nav,footer div,.resources{display:flex;align-items:center}
-header{justify-content:space-between;padding:1.05rem 0;border-bottom:1px solid var(--line)}
-.signature{font:italic 1.28rem var(--serif);color:var(--ink)}
-nav,footer div,.resources{gap:1.45rem;flex-wrap:wrap}
-nav a,.signature,h3 a,h4 a,footer a{text-decoration:none}
-nav a,footer{font-size:.93rem}small{font-size:.81em}
-.profile{display:grid;grid-template-columns:35% 1fr;gap:5%;padding:clamp(3rem,6vw,5.3rem) 0}
+html{scroll-padding-top:1.25rem}
+body{margin:0;color:var(--ink);background:#fff;font:1rem/1.55 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(880px,calc(100% - 3rem));margin:auto}
+a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#acbdcf}
+a:hover{color:#913d13;text-decoration-color:currentColor}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.skip{position:absolute;top:-6rem;background:white;padding:.5rem}.skip:focus{top:.5rem}
 h1,h2,h3,h4,p,figure{margin:0}
-h1,h2,h3{font-family:var(--serif);font-weight:normal;color:var(--ink);text-wrap:pretty}
-h1{font-size:clamp(3.15rem,5vw,4.6rem);line-height:1.02;letter-spacing:-.055em}
-.han{font:1.6rem/1.8 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.15em;color:var(--accent)}
-.affiliation{margin:.95rem 0 .4rem;font-weight:550}.affiliation span,.authors,figcaption,.date,footer{color:#526058}.affiliation span{font-weight:400}
-.identity>a,.resources a{font-size:.94rem}.biography{max-width:65ch}.biography p+p,.entry>p:not(.meta){margin-top:.7rem}
-.lead{font:clamp(1.55rem,2.6vw,2.05rem)/1.24 var(--serif);color:var(--ink);letter-spacing:-.02em}
-main>section+section{border-top:2px solid var(--ink);padding:1.35rem 0 2rem}
-h2{font-size:clamp(2rem,3.1vw,2.65rem);letter-spacing:-.035em;line-height:1.2}
-.paper{display:grid;grid-template-columns:minmax(0,1fr) 31%;align-items:center;gap:6%;padding:1.75rem 0}
-.paper+.paper,.record+.record{border-top:1px solid var(--line)}
-.paper:last-child,.record:last-child{padding-bottom:.5rem}
-.meta,.date{font:500 .88rem/1.5 var(--sans);color:var(--accent)}.meta span{padding:0 .4rem}
-.paper h3{font-size:clamp(1.45rem,2.2vw,1.9rem);line-height:1.18;letter-spacing:-.025em;margin-top:.35rem}
-h3 a,h4 a{color:inherit}
-.authors{font-size:.94rem;line-height:1.55}.authors strong{color:var(--ink)}
-.resources{gap:.5rem 1.25rem;margin-top:.8rem}
-figure a{display:block;background:white;border:1px solid var(--line);padding:.55rem}figure img{width:100%;height:auto;display:block}
-figcaption{font:italic .96rem/1.35 var(--serif);margin:.5rem .1rem 0}
-.record{display:grid;grid-template-columns:28% 1fr;gap:5%;padding:1.4rem 0}
-.record h3{font-size:1.4rem;line-height:1.3}h4{font-size:1.03rem;color:var(--ink);font-weight:600}.record p{max-width:74ch}
-footer{border-top:2px solid var(--ink);justify-content:space-between;padding:1.2rem 0 2rem;gap:1rem}footer span[lang]{margin-left:.5rem}
-@media(max-width:750px){.wrap{width:calc(100% - 2.5rem)}.profile{grid-template-columns:1fr;gap:1.7rem;padding:2.6rem 0}.paper{grid-template-columns:1fr;gap:1.2rem}figure{max-width:28rem}.record{grid-template-columns:1fr;gap:.4rem}.record h3{font-size:1.22rem}footer{align-items:flex-start;flex-wrap:wrap}}
-@media(max-width:420px){header nav,footer div{gap:.9rem}header .signature{font-size:1.1rem}nav a{font-size:.85rem}}
-@media print{header,footer,.skip{display:none}.wrap{width:100%}.profile{padding:1rem 0}.paper,.record{break-inside:avoid}body{background:#fff}}
+.profile{max-width:740px;margin:auto;padding:3.4rem 0 2.6rem}
+h1{font-size:clamp(2.15rem,5vw,2.9rem);letter-spacing:-.055em;line-height:1.2;font-weight:550;text-align:center;margin:0 0 1.35rem}
+h1 span{font:normal .55em "Songti SC",serif;color:var(--muted);letter-spacing:.045em;white-space:nowrap;vertical-align:.1em}
+.profile p+p{margin-top:.7rem}
+.profile-links,.resources{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:.72rem}
+.profile-links{justify-content:center;margin-top:1rem}
+.profile-links a,.resources a,h3 a,h4 a,footer a{text-decoration:none}
+.profile-links a:hover,.resources a:hover,h3 a:hover,h4 a:hover,footer a:hover{text-decoration:underline}
+.profile-links a+a:before,.resources a+a:before{content:"/";color:#8795a4;display:inline-block;margin-right:.72rem}
+main>section+section{margin-bottom:2.35rem}
+h2{display:flex;align-items:center;gap:1rem;font-size:1.5rem;font-weight:550;letter-spacing:-.035em}
+h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.paper{display:grid;grid-template-columns:29% 1fr;gap:2rem;align-items:center;padding:1.3rem 0 .65rem}
+.paper+.paper{padding-top:1.65rem}
+figure img{display:block;width:100%;height:auto}
+figure a{display:block;cursor:zoom-in}
+figure a[href^="https"]{cursor:pointer}
+figcaption{margin-top:.55rem;text-align:center;color:var(--muted);font-size:.82rem}
+.paper h3{font-size:1.15rem;line-height:1.32;letter-spacing:-.012em}.authors,.meta,.resources{font-size:.94rem}
+.authors{margin-top:.3rem}.meta{font-style:italic;margin:.12rem 0 .45rem;color:var(--muted)}
+.resources{margin-top:.38rem}.resources small{font-size:.87em}
+.record{display:grid;grid-template-columns:29% 1fr;gap:2rem;margin-top:1.2rem}
+.record h3,.record h4{font-size:1rem}.record h3,.date{color:var(--muted);font-weight:500}
+.record p{margin-top:.15rem}
+footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding:1rem 0 1.8rem;font-size:.9rem;color:var(--muted)}
+footer div{display:flex;gap:1rem;flex-wrap:wrap}
+@media(max-width:650px){.wrap{width:calc(100% - 2.25rem)}.profile{padding:2.15rem 0}.paper{display:flex;flex-direction:column-reverse;align-items:stretch;gap:.85rem}.paper figure{max-width:320px;width:100%;align-self:center}.record{display:block}.record h3,.date{font-size:.92rem}.record h4{margin:.15rem 0}.paper+.paper{margin-top:.8rem;border-top:1px solid var(--line)}}
+@media print{.profile{padding-top:0}footer,.skip{display:none}.paper,.record{break-inside:avoid}}
