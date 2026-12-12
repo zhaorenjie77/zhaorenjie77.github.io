@@ -85,3 +85,63 @@ html[lang="zh-Hans"] h1{letter-spacing:.03em}
     flex-wrap: wrap;
   }
 }
+
+
+/* Academic profile: a compact identity block followed by the research statement. */
+.profile {
+  max-width: none;
+  padding: 2.6rem 0 2.2rem;
+}
+.profile-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 1.4rem;
+}
+.profile h1 {
+  text-align: left;
+  margin: 0 0 .7rem;
+  font-size: clamp(2rem, 4.5vw, 2.65rem);
+}
+.profile h1 span {
+  font-family: inherit;
+  font-size: .55em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.profile .affiliation {
+  color: var(--muted);
+  font-size: .94rem;
+  margin-top: .12rem;
+}
+.profile-heading .profile-links {
+  flex-shrink: 0;
+  justify-content: flex-start;
+  margin-top: 0;
+  padding-bottom: .2rem;
+  font-size: .94rem;
+}
+.profile .bio {
+  max-width: 100%;
+}
+.record-label .date {
+  font-size: .86rem;
+  margin-top: .2rem;
+}
+@media (max-width: 700px) {
+  .toolbar {
+    flex-wrap: wrap;
+  }
+  .toolbar nav:first-child {
+    flex-wrap: wrap;
+  }
+  .profile-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .8rem;
+  }
+  .profile {
+    padding: 1.85rem 0 2rem;
+  }
+}
