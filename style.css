@@ -67,3 +67,21 @@ html[lang="zh-Hans"] h1{letter-spacing:.03em}
     flex-wrap: wrap;
   }
 }
+
+
+.awards-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.awards-list li + li {
+  margin-top: .9rem;
+}
+@media (max-width: 550px) {
+  .toolbar {
+    flex-wrap: wrap;
+  }
+  .toolbar nav:first-child {
+    flex-wrap: wrap;
+  }
+}
